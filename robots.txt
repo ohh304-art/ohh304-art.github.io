@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ohh304-art.github.io/games/sitemap.xml
+Sitemap: https://ohh304-art.github.io/sitemap.xml
